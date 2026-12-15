@@ -8,7 +8,7 @@ Startseite der Spiel-App **«GameMaster»** auf `https://monkeydsvakidan.github.
 | Musik-Quiz | `/MusicBattle/?mode=quiz` (öffnet direkt die Quiz-Startseite; Parameter seit MusicBattle 8.2) | MusicBattle |
 | TotalGuesser | `/TotalGuesser/` | TotalGuesser |
 | Poker | `/PokerFriends/` (Spielleiter für Texas Hold'em mit echten Chips, seit 26.11.2026) | PokerFriends |
-| Tools | klappt auf: `/MusicBattle/?tool=alben` (Alben-Fix), `/MusicBattle/?tool=rad` (Albumrad); `/#tools` öffnet direkt | MusicBattle |
+| Tools | klappt auf: `/MusicBattle/?tool=alben` (Alben-Fix), `/MusicBattle/?tool=rad` (Albumrad), `/MusicBattle/?tool=fehlend` (Fehlende Alben); `/#tools` öffnet direkt | MusicBattle |
 
 Planung und Entscheidungen stehen in `ROADMAP.md` (Phase 8) im Repo **MusicBattle** – dort Aufgaben abhaken und neue eintragen. Vorlage für Icons und Farben: `design/gamemaster-muster.html` im Repo MusicBattle.
 
